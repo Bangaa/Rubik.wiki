@@ -1,5 +1,3 @@
-# ALGORITMO
-
 El algoritmo de encriptación es un algoritmo de sustitución polialfabético y de permutación. La
 sustitución a realizar depende de la clave, del contenido del mensaje y del largo del mensaje a
 encriptar. La clave es de 26 carácteres de largo (letras desde la 'a' a la 'z). Técnicamente existen
